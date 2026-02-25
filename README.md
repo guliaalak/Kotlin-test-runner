@@ -64,3 +64,6 @@ kotlin-test-runner/
 ```
 npm run install-ext
 ```
+
+## Should look like this 
+<img width="110" height="48" alt="image" src="https://github.com/user-attachments/assets/ae0e61aa-fef9-43a2-8aff-f346b843ca2b" />
