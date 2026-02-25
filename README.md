@@ -66,4 +66,7 @@ npm run install-ext
 ```
 
 ## Should look like this 
-<img width="110" height="48" alt="image" src="https://github.com/user-attachments/assets/ae0e61aa-fef9-43a2-8aff-f346b843ca2b" />
+<img width="110" height="48" alt="image" src="https://github.com/user-attachments/assets/ae0e61aa-fef9-43a2-8aff-f346b843ca2b" /> - to run all tests
+
+<img width="150" height="76" alt="image" src="https://github.com/user-attachments/assets/aedd0d44-8d4f-4a63-bcb9-3e98aa812a88" /> - to run individual test
+
