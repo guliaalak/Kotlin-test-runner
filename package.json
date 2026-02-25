@@ -1,0 +1,41 @@
+{
+  "name": "kotlin-test-runner",
+  "displayName": "Kotlin Test Runner",
+  "description": "Inline Run/Debug buttons for Kotlin JUnit tests — adds code lenses next to @Test annotations, similar to IntelliJ",
+  "version": "1.0.0",
+  "publisher": "local",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Testing"
+  ],
+  "activationEvents": [
+    "onLanguage:kotlin"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "kotlinTestRunner.runTest",
+        "title": "Run Kotlin Test"
+      },
+      {
+        "command": "kotlinTestRunner.debugTest",
+        "title": "Debug Kotlin Test"
+      },
+      {
+        "command": "kotlinTestRunner.runTestClass",
+        "title": "Run Kotlin Test Class"
+      }
+    ]
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^3.0.0"
+  },
+  "scripts": {
+    "package": "vsce package --allow-missing-repository",
+    "install-ext": "vsce package --allow-missing-repository && cursor --install-extension kotlin-test-runner-1.0.0.vsix"
+  }
+}
